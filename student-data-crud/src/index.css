@@ -1,0 +1,15 @@
+.box{
+  height: 250px;
+  width: 400px;
+  background-color: red;
+  font-size: x-small;
+}
+
+.button{
+  height: 20;
+  width: 100;
+  background-color: green;
+  position: absolute;
+  bottom: 0px;
+}
+

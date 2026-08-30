@@ -1,0 +1,112 @@
+*{
+padding: 0;
+margin:0;
+box-sizing: border-box;
+}
+.app{
+  height: 100vh;
+  width:100vw;
+  background-color: black;
+  color:black;
+  padding: 20px;
+  gap:20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.parent{
+  height:270px;
+  width:230px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  
+ 
+  border-radius: 20px;
+  padding:7px;
+}
+
+.upper i{
+  height:5rem;
+  width:5rem;
+  border-radius: 50%;
+  border:2px black solid;
+  background-color: grey;
+}
+
+.i img{
+  height: 2rem;
+  width:2rem;
+  border-radius: 50%;
+}
+
+.upper{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.upper button{
+  height:1rem;
+  width: 3rem;
+  border-radius: 5px;
+  background-color: grey;
+  border:none;
+  font-size: 0.7rem;
+  padding: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.centre span{
+  font-size: 0.5rem;
+  color: grey;
+}
+
+.sub p{
+  border: 1px black solid;
+  background-color: grey;
+  width: 4rem;
+  height: 1rem;
+  font-size: 0.7rem;
+  padding-left: 3px;
+  margin-right: 3px;
+}
+
+.sub{
+  display: flex;
+  margin-top: 5px;
+}
+
+.centre{
+  height: 60%;
+}
+
+.centre h3{
+  margin-top: 4px;
+}
+
+.lower{
+  height: 30%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+  border-top: 1px solid black;
+}
+
+.lower span{
+color: grey;
+}
+
+.lower button{
+  height: 1.5rem;
+  width: 5rem;
+  background-color: black;
+  color: white;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 1px;
+}

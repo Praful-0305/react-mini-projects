@@ -1,0 +1,29 @@
+ async function handleAll(){
+   let data=await request.getAllData();
+   setStudentAll(data);
+   setStudent(null);
+  }
+
+  async function handleOne(){
+   let data=await request.getData(2);
+   setStudentAll([]);
+   setStudent(data);
+  }
+
+  async function add(){
+   let data=await request.addData(info);
+   setStudentAll([]);
+   setStudent(data);
+  }
+
+   async function update(){
+   let data=await request.updateData(6,info);
+   setStudentAll([]);
+   setStudent(data);
+  }
+
+   async function deleteD(){
+   let data=await request.deleteData(3);
+   setStudentAll([]);
+   setStudent(null);
+  }

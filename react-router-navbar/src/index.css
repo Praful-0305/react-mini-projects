@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+.navbar{
+  height: 60px;
+  background-color:aqua;
+ padding: 2px 20px 2px 20px;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+}
+
+.Nav2{
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  color: black;
+}
+
+h1{
+  font-size: larger;
+  font-weight: bolder;
+}
+
+.footer{
+  height: 60px;
+  background-color:aqua;
+ padding: 2px 20px 2px 20px;
+ display: flex;
+ align-items: center;
+ justify-content:center;
+ font-size: xx-large;
+ position:absolute;
+ bottom: 0;
+ left: 0;
+ width: 100vw;
+}
+
+#head{
+  font-size: xx-large;
+  color:brown;
+  font-family: Impact, 'Arial Narrow Bold', sans-serif;
+
+}
+
+.set{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  font-weight: bold;
+  font-size: xx-large;
+  top:250px;
+}
+
+.button{
+  height: 50px;
+  font-size: large;
+  background-color: gold;
+  display :flex;
+  align-items: center;
+  justify-content: center;
+
+}
